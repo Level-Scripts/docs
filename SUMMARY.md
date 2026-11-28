@@ -1,6 +1,10 @@
 # Table of contents
 
 * [Welcome](README.md)
+* [lvl\_core](lvl_core/README.md)
+  * [Installation](lvl_core/installation.md)
+  * [Configuration](lvl_core/configuration.md)
+  * [For developers](lvl_core/developers.md)
 
 ## Paid scripts
 

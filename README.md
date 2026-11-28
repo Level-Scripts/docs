@@ -32,10 +32,10 @@ layout:
 
 Documentation for every [Level Scripts](https://level-scripts.tebex.io/) resource.
 
-1. Install [lvl\_core](/broken/pages/d4NA0CdP3xV910vBZMWD), it is free and every script needs it.
+1. Install [lvl\_core](lvl_core/README.md), it is free and every script needs it.
 2. Follow the page of your script.
 
-New here? Start with [Installation](/broken/pages/qk6bxzbDxb0UtD6AFprD).
+New here? Start with [Installation](lvl_core/installation.md).
 
 ## Scripts
 
