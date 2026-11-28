@@ -46,10 +46,10 @@ layout:
 
 ## Requirements
 
-| Resource                                                          |                        |
-| ----------------------------------------------------------------- | ---------------------- |
-| [lvl\_core](../../lvl_core/)                                      | required               |
-| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required               |
-| Framework | ESX Legacy, QBCore, Qbox, ND Core, ox\_core or standalone |
+| Resource                                                          |                                                           |
+| ----------------------------------------------------------------- | --------------------------------------------------------- |
+| [lvl\_core](/broken/pages/d4NA0CdP3xV910vBZMWD)                   | required                                                  |
+| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                                                  |
+| Framework                                                         | ESX Legacy, QBCore, Qbox, ND Core, ox\_core or standalone |
 
-The framework is detected automatically, you can set it in [lvl\_core configuration](../../lvl_core/configuration.md).
+The framework is detected automatically, you can set it in [lvl\_core configuration](/broken/pages/av8LK3P5tlh8kzXPub9z).

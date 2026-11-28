@@ -1,12 +1,34 @@
 ---
+description: >-
+  Motels and apartment buildings: rent by the hour or day, keys, storage,
+  wardrobe, dirt and cleaning, player owned properties and an in-game creator.
+icon: hotel
 cover: ../../.gitbook/assets/cover_lvl_motel.png
 coverY: 0
 layout:
+  width: default
   cover:
     visible: true
-    size: full
-description: >-
-  Motels and apartment buildings: rent by the hour or day, keys, storage, wardrobe, dirt and cleaning, player owned properties and an in-game creator.
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # lvl\_motel
@@ -30,14 +52,6 @@ description: >-
 
 ## Requirements
 
-| Resource | |
-| --- | --- |
-| [lvl\_core](../../lvl_core/README.md) | required |
-| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required |
-| [oxmysql](https://github.com/overextended/oxmysql/releases/latest) | required |
-| ox\_target or qb-target | optional, without a target the script uses text UI |
-| Framework | ESX Legacy, QBCore, Qbox, ND Core, ox\_core |
-| Inventory | ox\_inventory, qs-inventory, codem-inventory, core\_inventory, tgiann-inventory, origen\_inventory, qb-inventory, ps-inventory, lj-inventory or your framework's own inventory, ox\_inventory recommended for the storage |
-| illenium-appearance, qb-clothing or esx\_skin | optional, for the wardrobe |
+<table data-search="false"><thead><tr><th>Resource</th><th></th></tr></thead><tbody><tr><td><a href="/broken/pages/d4NA0CdP3xV910vBZMWD">lvl_core</a></td><td>required</td></tr><tr><td><a href="https://github.com/overextended/ox_lib/releases/latest">ox_lib</a></td><td>required</td></tr><tr><td><a href="https://github.com/overextended/oxmysql/releases/latest">oxmysql</a></td><td>required</td></tr><tr><td>ox_target or qb-target</td><td>optional, without a target the script uses text UI</td></tr><tr><td>Framework</td><td>ESX Legacy, QBCore, Qbox, ND Core, ox_core</td></tr><tr><td>Inventory</td><td>ox_inventory, qs-inventory, codem-inventory, core_inventory, tgiann-inventory, origen_inventory, qb-inventory, ps-inventory, lj-inventory or your framework's own inventory, ox_inventory recommended for the storage</td></tr><tr><td>illenium-appearance, qb-clothing or esx_skin</td><td>optional, for the wardrobe</td></tr></tbody></table>
 
-Framework and inventory are detected automatically, you can set them in [lvl\_core configuration](../../lvl_core/configuration.md).
+Framework and inventory are detected automatically, you can set them in [lvl\_core configuration](/broken/pages/av8LK3P5tlh8kzXPub9z).

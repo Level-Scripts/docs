@@ -1,6 +1,6 @@
 # Configuration
 
-Framework, inventory and target are set in [lvl\_core configuration](../../lvl_core/configuration.md).
+Framework, inventory and target are set in [lvl\_core configuration](/broken/pages/av8LK3P5tlh8kzXPub9z).
 
 ## config.lua
 

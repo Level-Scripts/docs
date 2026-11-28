@@ -42,14 +42,14 @@ layout:
 
 ## Requirements
 
-| Resource                                                          |                                                                                           |
-| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [lvl\_core](../../lvl_core/)                                      | required                                                                                  |
-| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                                                                                  |
-| Framework | ESX Legacy, QBCore, Qbox, ND Core, ox\_core |
-| Inventory | ox\_inventory, qs-inventory, codem-inventory, core\_inventory, tgiann-inventory, origen\_inventory, qb-inventory, ps-inventory, lj-inventory or your framework's own inventory |
+| Resource                                                          |                                                                                                                                                                                |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [lvl\_core](/broken/pages/d4NA0CdP3xV910vBZMWD)                   | required                                                                                                                                                                       |
+| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                                                                                                                                                                       |
+| Framework                                                         | ESX Legacy, QBCore, Qbox, ND Core, ox\_core                                                                                                                                    |
+| Inventory                                                         | ox\_inventory, qs-inventory, codem-inventory, core\_inventory, tgiann-inventory, origen\_inventory, qb-inventory, ps-inventory, lj-inventory or your framework's own inventory |
 
-Framework and inventory are detected automatically, you can set them in [lvl\_core configuration](../../lvl_core/configuration.md).
+Framework and inventory are detected automatically, you can set them in [lvl\_core configuration](/broken/pages/av8LK3P5tlh8kzXPub9z).
 
 {% hint style="info" %}
 Extra slots and weight work only with ox\_inventory. Other inventories keep their own size.

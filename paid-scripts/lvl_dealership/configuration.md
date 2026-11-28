@@ -1,6 +1,6 @@
 # Configuration
 
-All options are in `config.lua`. Secrets are in `server/config.lua`. Framework, inventory and target are set in [lvl\_core configuration](../../lvl_core/configuration.md).
+All options are in `config.lua`. Secrets are in `server/config.lua`. Framework, inventory and target are set in [lvl\_core configuration](/broken/pages/av8LK3P5tlh8kzXPub9z).
 
 ## General
 
@@ -84,12 +84,12 @@ Config.Colors = {
 }
 ```
 
-| Mode | Result |
-| --- | --- |
-| `rgb` | Full colour picker |
-| `palette` | Only your colours from `palette` |
-| `gta` | GTA paints from `gta` (`id` = paint index, `hex` = swatch colour in the tablet) |
-| `false` | No colour step, the car keeps its default colour |
+| Mode      | Result                                                                          |
+| --------- | ------------------------------------------------------------------------------- |
+| `rgb`     | Full colour picker                                                              |
+| `palette` | Only your colours from `palette`                                                |
+| `gta`     | GTA paints from `gta` (`id` = paint index, `hex` = swatch colour in the tablet) |
+| `false`   | No colour step, the car keeps its default colour                                |
 
 ## Extras
 

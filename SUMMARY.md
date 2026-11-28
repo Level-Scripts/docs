@@ -2,16 +2,6 @@
 
 * [Welcome](README.md)
 
-## Getting started
-
-* [Installation](getting-started/installation.md)
-* [Language](getting-started/language.md)
-* [Troubleshooting](getting-started/troubleshooting.md)
-* [lvl\_core](lvl_core/README.md)
-  * [Installation](lvl_core/installation.md)
-  * [Configuration](lvl_core/configuration.md)
-  * [For developers](lvl_core/developers.md)
-
 ## Paid scripts
 
 * [lvl\_dealership](paid-scripts/lvl_dealership/README.md)
@@ -25,7 +15,7 @@
   * [Usage](paid-scripts/lvl_motel/usage.md)
   * [Configuration](paid-scripts/lvl_motel/configuration.md)
   * [FAQ](paid-scripts/lvl_motel/faq.md)
-* [RC Vehicles & Drones](paid-scripts/lvl_rc/README.md)
+* [lvl\_rc](paid-scripts/lvl_rc/README.md)
   * [Installation](paid-scripts/lvl_rc/installation.md)
   * [Usage](paid-scripts/lvl_rc/usage.md)
   * [Configuration](paid-scripts/lvl_rc/configuration.md)
