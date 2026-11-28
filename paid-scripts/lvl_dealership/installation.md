@@ -103,7 +103,7 @@ Copy the images from the `INSTALL` folder into the image folder of your inventor
 6. Connect your car keys and fuel in `Config.OnVehicleSpawned` (see [Hooks](configuration.md#hooks)).
 
 {% hint style="info" %}
-Coming from v1? Data from the old tables (vehicles, categories, showroom, codes, settings) is copied on the first start. Nothing is deleted.
+Coming from the old lvl\_dealership 1.x? Data from the old tables (vehicles, categories, showroom, codes, settings) is copied on the first start. Nothing is deleted.
 {% endhint %}
 
 ## Database
@@ -123,5 +123,9 @@ Created automatically. `INSTALL/lvl_dealership.sql` only if your database user c
 | `lvl_dealership_transactions` | Company transactions |
 | `lvl_dealership_settings` | Name and logo per dealership |
 | `lvl_dealership_webhooks` | Webhooks per dealership and event |
+| `lvl_dealership_reservations` | Reservations of cars out of stock |
+| `lvl_dealership_watch` | Watchlist |
+| `lvl_dealership_history` | Vehicle history events |
+| `lvl_dealership_reports` | Bought history reports |
 
 Bought vehicles are saved to the vehicles table of your framework (`owned_vehicles` on ESX, `player_vehicles` on QBCore and Qbox, the vehicle table of the framework on ND Core and ox\_core).

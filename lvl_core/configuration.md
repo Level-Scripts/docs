@@ -32,6 +32,10 @@ UI = 'auto',
 -- job money: 'auto' | 'lvl_banking' | 'okokBanking' | 'Renewed-Banking'
 -- | 'qb-banking' | 'qb-management' | 'esx_addonaccount' | 'none'
 Society = 'auto',
+
+-- police alerts: 'auto' | 'lvl_mdt' | 'cd_dispatch' | 'ps-dispatch' | 'qs-dispatch'
+-- | 'core_dispatch' | 'rcore_dispatch' | 'none' (none = on-duty police only get a notification)
+Dispatch = 'auto',
 ```
 
 A single setting below wins over `UI`. For example `UI = 'lation_ui'` with `Notify.system = 'okokNotify'` uses Lation for everything except notifications.

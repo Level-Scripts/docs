@@ -48,7 +48,7 @@ layout:
 | [lvl\_core](../../lvl_core/)                                      | required                                               |
 | [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                                               |
 | A hacking minigame                                                | default `mhacking`, change it in `client/editable.lua` |
-| A lockpick minigame                                               | default `t3_lockpick`, change it in `Config.Lockpick`  |
+| A lockpick minigame                                               | optional, `t3_lockpick` if started, otherwise the ox\_lib skill check (`Config.Lockpick`)  |
 | Framework | ESX Legacy, QBCore, Qbox, ND Core, ox\_core |
 | Inventory | ox\_inventory, qs-inventory, codem-inventory, core\_inventory, tgiann-inventory, origen\_inventory, qb-inventory, ps-inventory, lj-inventory or your framework's own inventory |
 

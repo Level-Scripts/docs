@@ -1,6 +1,12 @@
 # Table of contents
 
 * [Welcome](README.md)
+
+## Getting started
+
+* [Installation](getting-started/installation.md)
+* [Language](getting-started/language.md)
+* [Troubleshooting](getting-started/troubleshooting.md)
 * [lvl\_core](lvl_core/README.md)
   * [Installation](lvl_core/installation.md)
   * [Configuration](lvl_core/configuration.md)
@@ -12,17 +18,18 @@
   * [Installation](paid-scripts/lvl_dealership/installation.md)
   * [Usage](paid-scripts/lvl_dealership/usage.md)
   * [Configuration](paid-scripts/lvl_dealership/configuration.md)
+  * [Exports](paid-scripts/lvl_dealership/exports.md)
   * [FAQ](paid-scripts/lvl_dealership/faq.md)
 * [lvl\_motel](paid-scripts/lvl_motel/README.md)
   * [Installation](paid-scripts/lvl_motel/installation.md)
   * [Usage](paid-scripts/lvl_motel/usage.md)
   * [Configuration](paid-scripts/lvl_motel/configuration.md)
   * [FAQ](paid-scripts/lvl_motel/faq.md)
-* [lvl\_rccar](paid-scripts/lvl_rccar/README.md)
-  * [Installation](paid-scripts/lvl_rccar/installation.md)
-  * [Usage](paid-scripts/lvl_rccar/usage.md)
-  * [Configuration](paid-scripts/lvl_rccar/configuration.md)
-  * [FAQ](paid-scripts/lvl_rccar/faq.md)
+* [RC Vehicles & Drones](paid-scripts/lvl_rc/README.md)
+  * [Installation](paid-scripts/lvl_rc/installation.md)
+  * [Usage](paid-scripts/lvl_rc/usage.md)
+  * [Configuration](paid-scripts/lvl_rc/configuration.md)
+  * [FAQ](paid-scripts/lvl_rc/faq.md)
 * [lvl\_carplay](paid-scripts/lvl_carplay/README.md)
   * [Installation](paid-scripts/lvl_carplay/installation.md)
   * [Usage](paid-scripts/lvl_carplay/usage.md)

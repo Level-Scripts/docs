@@ -76,10 +76,15 @@ Lockpick, `config.lua`:
 
 ```lua
 Config.LockpickItem = "usb_lockpick"
-Config.Lockpick = function()
-    return exports["t3_lockpick"]:startLockpick(Config.LockpickItem, 1, 1)   -- must return true or false
+Config.Lockpick = function()   -- must return true or false
+    if GetResourceState('t3_lockpick') == 'started' then
+        return exports["t3_lockpick"]:startLockpick(Config.LockpickItem, 1, 1)
+    end
+    return lib.skillCheck({ 'easy', 'medium', 'medium' }, { 'w', 'a', 's', 'd' })
 end
 ```
+
+Without t3\_lockpick the ox\_lib skill check is used.
 
 ## Dispatch
 

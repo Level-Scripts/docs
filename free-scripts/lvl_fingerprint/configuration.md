@@ -1,7 +1,7 @@
 # Configuration
 
 ```lua
-Config.InteractMethod = 'target'    -- 'target', 'item' or 'command'
+Config.InteractMethod = 'target'    -- 'target', 'item' or 'command' (item and command open a closest player chooser, target falls back to command when lvl_core Target = 'none')
 Config.ItemName = 'fingerprint'     -- for 'item'
 Config.CommandName = 'fingerprint'  -- for 'command'
 

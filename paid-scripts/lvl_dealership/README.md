@@ -39,19 +39,22 @@ layout:
 ## Features
 
 * Self-service shops, player owned companies and a used car lot
-* Catalog tablet with search, specs and compare
+* Catalog tablet with search, specs, compare and up to 10 photos per car
 * Showroom cars placed in game
 * Test drives in a private world
 * Colours: RGB, own palette or GTA paints
 * Custom plates with a blocked word list
 * Financing with interest, payoff and repossession
 * Discount codes and voucher items
+* Reservations of cars that are out of stock, watchlist with price and stock alerts
+* Vehicle history report for used cars
 * Return window and sell back
-* Boss tablet: staff, company money, statistics
+* Boss tablet: staff, company money, statistics, own categories (toggle in `/dealeradmin`)
 * Stock orders delivered by NPC trucks
 * Company vehicles and custom currency
 * Admin panel `/dealeradmin` for everything
 * Discord logs per dealership and event
+* Exports and an event for developers, see [Exports](exports.md)
 
 ## Requirements
 

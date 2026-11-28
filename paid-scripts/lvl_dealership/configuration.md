@@ -48,6 +48,32 @@ Config.Financing = {
 
 A financed car cannot be sold back or returned until it is paid off.
 
+## Reservations, watchlist and history
+
+```lua
+-- reserve a car that is out of stock (owned dealerships), the deposit is taken off the price on purchase
+Config.Reservations = {
+    enabled = true,
+    deposit = 10,          -- % of the price, paid from the bank, goes to the company account
+    holdHours = 48,        -- how long a delivered car waits, after that it is back on sale and the deposit is kept
+    maxPerPlayer = 2,      -- open reservations per player
+    refundOnCancel = true, -- give the deposit back when the player cancels
+}
+
+-- heart button on a car: notification when it gets cheaper or is back in stock
+Config.Watchlist = {
+    enabled = true,
+    max = 10,              -- watched cars per player
+}
+
+-- vehicle history for used cars (owners, financing, repossession, condition at intake)
+Config.History = {
+    enabled = true,
+    price = 0,             -- price of the report for buyers in the used lot, 0 = free, paid once per car
+    intake = true,         -- staff see the history when buying a car into the used lot
+}
+```
+
 ## Colours
 
 ```lua
@@ -122,6 +148,16 @@ Config.TestDrive = {
     privateWorld = true,    -- own routing bucket, nobody gets in the way
     damageFee = 500,        -- max fee for a wrecked car, scaled by damage
 }
+```
+
+## Showroom
+
+```lua
+-- placing showroom cars: aim with the mouse, rotate with the arrows, E place, Backspace cancel (GTA control ids)
+Config.PlaceKeys = { confirm = 38, cancel = 177, left = 174, right = 175 }
+
+-- showroom cars exist only near the dealership (local entities, no network load)
+Config.ShowroomDistance = 90.0
 ```
 
 ## Stock orders

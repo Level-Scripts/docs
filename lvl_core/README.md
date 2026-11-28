@@ -44,6 +44,7 @@ layout:
 | Text UI           | ox\_lib, okokTextUI, jg-textui, cd\_drawtextui, brutal\_textui, lation\_ui, QBCore, ESX, GTA, custom                                                                                  | `TextUI.system`   |
 | Menus and dialogs | ox\_lib, lation\_ui                                                                                                                                                                   | `Menu.system`     |
 | Job money         | lvl\_banking, okokBanking, Renewed-Banking, qb-banking, qb-management, esx\_addonaccount                                                                                              | `Society`         |
+| Police alerts | lvl\_mdt, cd\_dispatch, ps-dispatch, qs-dispatch, core\_dispatch, rcore\_dispatch, notification only | `Dispatch` |
 
 ## Requirements
 

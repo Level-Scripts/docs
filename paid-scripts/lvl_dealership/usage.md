@@ -26,7 +26,7 @@ After the first start `server/starter.lua` is not used anymore. Create, edit and
 | --- | --- | --- |
 | `/dealeradmin` | admins | Opens the admin panel (name set in `Config.AdminCommand`) |
 | `G` | test driver | Ends the test drive early (`Config.TestDrive.endKey`) |
-| `E` / `Backspace` / arrows / `Shift` | staff | Confirm, cancel, rotate and fine rotate when placing a showroom car (`Config.PlaceKeys`) |
+| Mouse / arrows / `E` / `Backspace` | staff | Showroom car placement: aim with the mouse, rotate with the left and right arrows, `E` place, `Backspace` cancel (`Config.PlaceKeys`) |
 
 Admins are players in `Config.AdminGroups` or with the ACE permission `lvl_dealership.admin`:
 
@@ -41,8 +41,8 @@ add_ace group.admin lvl_dealership.admin allow
 | Page | What you can do |
 | --- | --- |
 | Overview | Sales today and in 7 days, company money, open loans |
-| Settings | Name, type, job, positions (ped, spawn, boss laptop, sell point, test drive routes, delivery), blip, license, currency. Positions are taken from where you stand. |
-| Catalog | Add, edit and delete cars and categories, price, purchase price, stock, change all prices by %, copy the catalog to another dealership |
+| Settings | Name, type, job, positions (ped, spawn, boss laptop, sell point, test drive routes, delivery), blip, license, currency, returns, financing, company purchases and "Owner can manage categories". Positions are taken from where you stand. |
+| Catalog | Add, edit and delete cars and categories, up to 10 photos per car, price, purchase price, stock, change all prices by %, copy the catalog to another dealership |
 | Orders | See open stock orders, complete or cancel them (the company gets a refund for cars not delivered) |
 | Loans | Search loans, postpone a payment, forgive the rest, repossess the car |
 | Sales | Sales log with search |
