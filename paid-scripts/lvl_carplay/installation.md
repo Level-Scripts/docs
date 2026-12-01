@@ -1,12 +1,12 @@
 # Installation
 
-1. Put `lvl_carplay` into your resources.
+1. Put `lvl_carradio` into your resources.
 2. Add it to `server.cfg` after xsound and lvl\_core:
 
 ```
 ensure xsound
 ensure lvl_core
-ensure lvl_carplay
+ensure lvl_carradio
 ```
 
 3. Optional: add search keys to `Config.Keys` (see [Search keys](configuration.md#search-keys)).

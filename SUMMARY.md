@@ -24,7 +24,7 @@
   * [Usage](paid-scripts/lvl_rc/usage.md)
   * [Configuration](paid-scripts/lvl_rc/configuration.md)
   * [FAQ](paid-scripts/lvl_rc/faq.md)
-* [lvl\_carplay](paid-scripts/lvl_carplay/README.md)
+* [lvl\_carradio](paid-scripts/lvl_carplay/README.md)
   * [Installation](paid-scripts/lvl_carplay/installation.md)
   * [Usage](paid-scripts/lvl_carplay/usage.md)
   * [Configuration](paid-scripts/lvl_carplay/configuration.md)

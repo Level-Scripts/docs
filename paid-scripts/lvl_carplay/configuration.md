@@ -5,7 +5,7 @@ All options are in `config.lua`.
 ## General
 
 ```lua
-Config.Command = 'carplay'
+Config.Command = 'carradio'
 Config.Key = 'F7'
 
 Config.PassengersCanDrive = false   -- passengers can use autopilot and cruise control

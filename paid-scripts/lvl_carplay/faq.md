@@ -4,7 +4,7 @@
 
 <summary>No music plays</summary>
 
-xsound must run and start before lvl\_carplay. Check `Config.Audio.XSoundResource`.
+xsound must run and start before lvl\_carradio. Check `Config.Audio.XSoundResource`.
 
 </details>
 

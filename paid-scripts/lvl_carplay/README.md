@@ -3,7 +3,7 @@ description: >-
   An in-car screen with synced music, GTA radio, playlists, a navigation map,
   vehicle controls, autopilot and cruise control.
 icon: radio
-cover: ../../.gitbook/assets/cover_lvl_carplay.png
+cover: ../../.gitbook/assets/cover_carradio.png
 coverY: 0
 layout:
   width: default
@@ -31,7 +31,7 @@ layout:
     visible: true
 ---
 
-# lvl\_carplay
+# lvl\_carradio
 
 [Buy on Tebex](https://level-scripts.tebex.io/package/carplay) | [Discord](https://www.discord.gg/UKqwhpjczw)
 
