@@ -33,11 +33,11 @@ layout:
 
 # lvl\_carradio
 
-[Buy on Tebex](https://level-scripts.tebex.io/package/carplay) | [Discord](https://www.discord.gg/UKqwhpjczw)
+[Buy on Tebex](https://level-scripts.tebex.io/package/carradio) | [Discord](https://www.discord.gg/UKqwhpjczw)
 
 ## Features
 
-* Synced music from YouTube and Spotify links, the whole car hears it
+* Synced music from URL links, the whole car hears it
 * Music heard outside the car, louder with open doors, windows or roof
 * 25 GTA radio stations with logos
 * Playlists saved on the server, shared by code
