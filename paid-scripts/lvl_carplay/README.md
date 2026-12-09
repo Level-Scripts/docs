@@ -37,7 +37,7 @@ layout:
 
 ## Features
 
-* Synced music from URL links, the whole car hears it
+* Synced music, the whole car hears it
 * Music heard outside the car, louder with open doors, windows or roof
 * 25 GTA radio stations with logos
 * Playlists saved on the server, shared by code
