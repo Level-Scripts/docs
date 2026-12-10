@@ -32,18 +32,6 @@ Config.Radio = {
 }
 ```
 
-### Search keys
-
-Optional, server side only.
-
-```lua
-Config.Keys = {
-    YouTubeApiKey = '',        -- console.cloud.google.com
-    SpotifyClientId = '',      -- developer.spotify.com, for Spotify search
-    SpotifyClientSecret = '',
-}
-```
-
 ### Autopilot
 
 ```lua
