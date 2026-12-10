@@ -53,5 +53,5 @@ layout:
 | ----------------------------------------------------------------- | ------------------------- |
 | [lvl\_core](/broken/pages/d4NA0CdP3xV910vBZMWD)                   | required                  |
 | [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                  |
-| [xsound](https://github.com/Xogy/xsound)                          | required, plays the music |
+| [xsound](https://github.com/Xogy/xsound)                          | required                  |
 | Framework                                                         | not needed, standalone    |
