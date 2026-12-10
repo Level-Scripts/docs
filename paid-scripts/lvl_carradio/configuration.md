@@ -130,8 +130,7 @@ The order is the menu order. Stations missing in your game build are hidden.
 ### Other
 
 ```lua
-Config.Audio = { XSoundResource = 'xsound', LoadTimeout = 20 }
-Config.Streamer = { VolumeCommand = 'carvolume' }
+Config.Streamer = { Command = 'carstreamer', VolumeCommand = 'carvolume' }
 ```
 
 Exports for developers are on Usage.

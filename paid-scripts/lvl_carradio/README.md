@@ -55,5 +55,4 @@ layout:
 | ----------------------------------------------------------------- | ---------------------- |
 | lvl\_core                                                         | required               |
 | [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required               |
-| [xsound](https://github.com/Xogy/xsound)                          | required               |
 | Framework                                                         | not needed, standalone |
