@@ -9,7 +9,7 @@ ensure lvl_core
 ensure lvl_carradio
 ```
 
-3. Optional: add search keys to `Config.Keys` (see [Search keys](configuration.md#search-keys)).
+3. Optional: add search keys to `Config.Keys` (see Search keys).
 4. Restart. No database and no items, playlists and places are saved in the server KVP.
 
 {% hint style="warning" %}

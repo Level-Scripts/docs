@@ -24,11 +24,11 @@
   * [Usage](paid-scripts/lvl_rc/usage.md)
   * [Configuration](paid-scripts/lvl_rc/configuration.md)
   * [FAQ](paid-scripts/lvl_rc/faq.md)
-* [lvl\_carradio](paid-scripts/lvl_carplay/README.md)
-  * [Installation](paid-scripts/lvl_carplay/installation.md)
-  * [Usage](paid-scripts/lvl_carplay/usage.md)
-  * [Configuration](paid-scripts/lvl_carplay/configuration.md)
-  * [FAQ](paid-scripts/lvl_carplay/faq.md)
+* [lvl\_carradio](paid-scripts/lvl_carradio/README.md)
+  * [Installation](paid-scripts/lvl_carradio/installation.md)
+  * [Usage](paid-scripts/lvl_carradio/usage.md)
+  * [Configuration](paid-scripts/lvl_carradio/configuration.md)
+  * [FAQ](paid-scripts/lvl_carradio/faq.md)
 
 ## Free scripts
 

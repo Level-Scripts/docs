@@ -1,6 +1,6 @@
 # Usage
 
-## Commands and controls
+### Commands and controls
 
 | Command / key      | What it does                                                                  |
 | ------------------ | ----------------------------------------------------------------------------- |
@@ -9,38 +9,19 @@
 | `/carvolume 0-100` | Your own volume of car music, saved per player                                |
 | `/streamermode`    | xSound streamer mode, mutes all music just for you                            |
 
-## Apps
+### Apps
 
-| App       |                                                                    |
-| --------- | ------------------------------------------------------------------ |
-| Music     | Search, paste a YouTube or Spotify link, queue, repeat, volume     |
-| Radio     | GTA stations, plays the in-game radio of the car                   |
-| Playlists | Save tracks, share a playlist by code                              |
-| Map       | Drag, zoom, click to set a destination                             |
-| Places    | Your saved places and the nearest services                         |
-| Vehicle   | Windows, doors, hood, trunk, lights, indicators, lock, roof, tyres |
-| Drive     | Autopilot and cruise control                                       |
+<table data-search="false"><thead><tr><th>App</th><th></th></tr></thead><tbody><tr><td>Music</td><td>Search, paste a YouTube or Spotify link, queue, repeat, volume</td></tr><tr><td>Radio</td><td>GTA stations, plays the in-game radio of the car</td></tr><tr><td>Playlists</td><td>Save tracks, share a playlist by code</td></tr><tr><td>Map</td><td>Drag, zoom, click to set a destination</td></tr><tr><td>Places</td><td>Your saved places and the nearest services</td></tr><tr><td>Vehicle</td><td>Windows, doors, hood, trunk, lights, indicators, lock, roof, tyres</td></tr><tr><td>Drive</td><td>Autopilot and cruise control</td></tr></tbody></table>
 
 Only the driver controls the vehicle, autopilot and cruise control. Passengers can roll their own window and use music.
 
-## Exports
+### Exports
 
-### Client
+#### Client
 
-| Export                                                                  | Returns                                                         |
-| ----------------------------------------------------------------------- | --------------------------------------------------------------- |
-| `exports.lvl_carradio:isOpen()`                                         | `true` when the CarRadio screen is open                         |
-| `exports.lvl_carradio:open()`                                           | Opens CarRadio in the current vehicle                           |
-| `exports.lvl_carradio:close()`                                          | Closes CarRadio                                                 |
-| `exports.lvl_carradio:getNowPlaying(vehicle?)`                          | What plays in the vehicle (default your current one), see below |
-| `exports.lvl_carradio:isAutopilotActive()`                              | `true` while autopilot drives                                   |
-| `exports.lvl_carradio:stopAutopilot()`                                  | Turns autopilot off                                             |
-| `exports.lvl_carradio:isCruiseActive()`                                 | `true` while cruise control is on                               |
-| `exports.lvl_carradio:stopCruise()`                                     | Turns cruise control off                                        |
-| `exports.lvl_carradio:getStreamerMode()`, `setStreamerMode(state)`      | Streamer mode                                                   |
-| `exports.lvl_carradio:getPersonalVolume()`, `setPersonalVolume(volume)` | Personal music volume (0-100)                                   |
+<table data-search="false"><thead><tr><th>Export</th><th>Returns</th></tr></thead><tbody><tr><td><code>exports.lvl_carradio:isOpen()</code></td><td><code>true</code> when the CarRadio screen is open</td></tr><tr><td><code>exports.lvl_carradio:open()</code></td><td>Opens CarRadio in the current vehicle</td></tr><tr><td><code>exports.lvl_carradio:close()</code></td><td>Closes CarRadio</td></tr><tr><td><code>exports.lvl_carradio:getNowPlaying(vehicle?)</code></td><td>What plays in the vehicle (default your current one), see below</td></tr><tr><td><code>exports.lvl_carradio:isAutopilotActive()</code></td><td><code>true</code> while autopilot drives</td></tr><tr><td><code>exports.lvl_carradio:stopAutopilot()</code></td><td>Turns autopilot off</td></tr><tr><td><code>exports.lvl_carradio:isCruiseActive()</code></td><td><code>true</code> while cruise control is on</td></tr><tr><td><code>exports.lvl_carradio:stopCruise()</code></td><td>Turns cruise control off</td></tr><tr><td><code>exports.lvl_carradio:getStreamerMode()</code>, <code>setStreamerMode(state)</code></td><td>Streamer mode</td></tr><tr><td><code>exports.lvl_carradio:getPersonalVolume()</code>, <code>setPersonalVolume(volume)</code></td><td>Personal music volume (0-100)</td></tr></tbody></table>
 
-### Server
+#### Server
 
 | Export                                        | Returns                                                                       |
 | --------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -54,7 +35,7 @@ Only the driver controls the vehicle, autopilot and cruise control. Passengers c
 { type = 'station', station = 'RADIO_03_HIPHOP_NEW' }
 ```
 
-### Examples
+#### Examples
 
 ```lua
 -- close CarPlay when a player gets cuffed
@@ -64,6 +45,6 @@ exports.lvl_carradio:close()
 exports.lvl_carradio:stopMusic(vehicle)
 ```
 
-### Events
+#### Events
 
 `lvl_carradio:cruise` (client) fires when cruise control turns on or off, for example for a HUD.

@@ -33,9 +33,11 @@ layout:
 
 # lvl\_carradio
 
+## lvl\_carradio
+
 [Buy on Tebex](https://level-scripts.tebex.io/package/carradio) | [Discord](https://www.discord.gg/UKqwhpjczw)
 
-## Features
+### Features
 
 * Synced music, the whole car hears it
 * Music heard outside the car, louder with open doors, windows or roof
@@ -47,11 +49,11 @@ layout:
 * Autopilot by speed limits and cruise control with presets
 * Personal volume and streamer mode
 
-## Requirements
+### Requirements
 
-| Resource                                                          |                           |
-| ----------------------------------------------------------------- | ------------------------- |
-| [lvl\_core](/broken/pages/d4NA0CdP3xV910vBZMWD)                   | required                  |
-| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required                  |
-| [xsound](https://github.com/Xogy/xsound)                          | required                  |
-| Framework                                                         | not needed, standalone    |
+| Resource                                                          |                        |
+| ----------------------------------------------------------------- | ---------------------- |
+| lvl\_core                                                         | required               |
+| [ox\_lib](https://github.com/overextended/ox_lib/releases/latest) | required               |
+| [xsound](https://github.com/Xogy/xsound)                          | required               |
+| Framework                                                         | not needed, standalone |
